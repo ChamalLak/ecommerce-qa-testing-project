@@ -85,6 +85,8 @@ Test design techniques:
 
 - Equivalence Partitioning
 - Boundary Value Analysis
+- Decision Table Testing
+- State Transition Testing
 - Error Guessing
 
 ## 6. Test Environment
