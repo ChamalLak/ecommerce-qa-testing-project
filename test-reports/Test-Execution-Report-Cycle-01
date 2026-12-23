@@ -1,0 +1,140 @@
+# Test Execution Report
+
+## 1. Project Information
+
+- Project Name: E-Commerce QA Testing Project
+- Application Under Test: SauceDemo (Swag Labs)
+- Application URL: https://www.saucedemo.com/
+- Test Cycle: Cycle 01
+- Testing Type: Manual Testing
+- Tester: Chamal Lakshan
+- Execution Start Date: [12/23/2026]
+- Execution End Date: [12/23/2026]
+
+## 2. Test Environment
+
+- Operating System: [Windows Version 26H2 (0S Build 26300.10251)]
+- Primary Browser: Google Chrome Version 159.0.8154.113 (Official Build) (64-bit)
+- Secondary Browser: Microsoft Edge Version 159.0.4402.78 (Official build) (64-bit)
+- Application Build: Not specified
+- Test Account: standard_user
+- Test Management Tool: Microsoft Excel
+
+## 3. Testing Scope
+
+The following application modules were included in the manual testing scope:
+
+- Login
+- Product Inventory
+- Product Details
+- Product Sorting
+- Shopping Cart
+- Checkout Information
+- Checkout Overview
+- Order Confirmation
+- Logout and Session Management
+- Non-Functional Checks
+- End-to-End Shopping Workflow
+
+## 4. Test Execution Summary
+
+| Metric | Result |
+|---|---|
+| Total Test Cases | 60 |
+| Passed | 60 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Observed | 12 |
+| Not Applicable | 0 |
+| Executed Test Cases | 60 |
+| Execution Progress | 100% |
+| Pass Rate | 100% |
+
+## 5. Test Evidence
+
+Test evidence is maintained in the screenshots/cycle-01 directory.
+
+Relevant screenshot paths are recorded in the Test-Cases.xlsx workbook.
+
+## 6. Defect Observations
+
+- Failed Test Cases: 0
+- Confirmed Defects: 0
+- Defect Reporting Status: 0
+
+Detailed defect reports will be maintained during the Bug Reporting phase.
+
+## 7. Blocked Test Cases
+
+no test cases were blocked.
+
+## 8. Exploratory Testing Observations
+
+Exploratory testing was conducted to investigate application
+behavior under boundary conditions and unusual user interactions.
+
+The following conditions were included:
+
+- Uppercase username handling.
+- Shopping cart persistence after page refresh.
+- One-character first name.
+- Two-character first name.
+- One-character last name.
+- Two-character last name.
+- One-character postal code.
+- Two-character postal code.
+- Spaces-only first name.
+- Alphabetic postal code.
+- Long first name.
+- Repeated Finish action.
+
+The actual application behavior was recorded in the
+`Test-Cases.xlsx` workbook.
+
+Since official application specifications are not available,
+certain validation rules and expected behaviors require further
+clarification.
+
+These exploratory results should be reviewed before assigning
+final pass or fail verdicts where expected behavior is unconfirmed.
+
+
+## 9. Limitations
+
+- Application requirements are inferred from the demo application.
+- Official application specifications are not available.
+- Testing is limited to the selected test scope and environments.
+- Unconfirmed expected behaviors are recorded as observations rather than confirmed defects.
+
+## 10. Conclusion
+
+Manual test execution for Cycle 01 of the E-Commerce QA Testing
+Project was completed.
+
+A total of 60 test cases were executed across the defined
+application modules and functionalities.
+
+According to the current test execution records, all 60 test cases
+were marked as passed, with no failed or blocked test cases.
+
+The test cycle achieved 100% execution progress and a recorded
+pass rate of 100%.
+
+The application demonstrated expected functionality across the
+tested core e-commerce workflows.
+
+Exploratory test results requiring requirement clarification
+should be reviewed before finalizing the overall test verdict.
+
+Further testing activities are recommended to improve test
+coverage and evaluate additional application behavior.
+
+## 11. Next Steps
+
+- Review failed test cases.
+- Document confirmed defects.
+- Re-execute blocked tests when possible.
+- Clarify uncertain expected behaviors.
+- Prepare the Requirement Traceability Matrix.
+- Prepare the final Test Summary Report.
